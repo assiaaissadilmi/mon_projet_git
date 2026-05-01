@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VELOCE | Contact & About</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .contact-page { min-height:100vh; padding:140px 60px 80px; display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start; }
+    .contact-form input, .contact-form textarea, .contact-form select {
+      width:100%; background:#111; border:1px solid #222; color:var(--white);
+      padding:16px 20px; margin-bottom:20px; font-family:'Rajdhani',sans-serif;
+      font-size:1rem; transition:border-color 0.3s; outline:none;
+    }
+    .contact-form input:focus, .contact-form textarea:focus { border-color:var(--red); }
+    .contact-form textarea { height:150px; resize:vertical; }
+    .contact-info-item { display:flex; gap:20px; margin-bottom:30px; }
+    .contact-icon { width:50px; height:50px; background:var(--red); display:flex; align-items:center; justify-content:center; font-size:1.3rem; flex-shrink:0; }
+    .contact-text h4 { margin-bottom:4px; font-size:0.8rem; letter-spacing:2px; text-transform:uppercase; color:var(--gray); }
+    .contact-text p { font-size:1.1rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">VEL<span>O</span>CE</a>
+    <ul>
+      <li><a href="index.html#models">Models</a></li>
+      <li><a href="about.html" style="color:var(--red)">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="contact-page">
+    <div>
+      <span class="section-tag">// Get in Touch</span>
+      <h1 class="section-title" style="margin-bottom:20px">RESERVE YOUR <span>DREAM</span></h1>
+      <p style="color:var(--gray);line-height:1.8;margin-bottom:50px;font-size:1.1rem;">Our team of supercar specialists is ready to help you find and acquire your perfect machine. Every inquiry receives a personal response within 24 hours.</p>
+      <div class="contact-info-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-text"><h4>Showroom</h4><p>Boulevard des Martyrs, Algiers, Algeria</p></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-text"><h4>Phone</h4><p>+213 555 000 000</p></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">✉️</div>
+        <div class="contact-text"><h4>Email</h4><p>info@veloce.dz</p></div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <input type="text" placeholder="Your Name" />
+      <input type="email" placeholder="Email Address" />
+      <input type="tel" placeholder="Phone Number" />
+      <select>
+        <option value="">Interested In...</option>
+        <option>Ferrari 296 GTB</option>
+        <option>Lamborghini Huracán EVO</option>
+        <option>McLaren 720S Spider</option>
+        <option>Porsche 911 GT3 RS</option>
+        <option>Bugatti Chiron Super Sport</option>
+        <option>Other Model</option>
+      </select>
+      <textarea placeholder="Tell us about your requirements..."></textarea>
+      <button class="btn-primary" style="width:100%;border:none;cursor:pointer;font-size:1rem;"><span>Send Inquiry</span></button>
+    </div>
+  </div>
+</body>
+</html>

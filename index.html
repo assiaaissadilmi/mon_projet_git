@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VELOCE | Supercars & Hypercars</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">VEL<span>O</span>CE</div>
+    <ul>
+      <li><a href="#models">Models</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="about.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-tag">⚡ New Season 2025 Collection</div>
+      <h1>DRIVE THE <span>IMPOSSIBLE</span></h1>
+      <p>The world's most exclusive hypercars and supercars — handpicked for those who refuse ordinary. Power. Prestige. Pure adrenaline.</p>
+      <div class="hero-btns">
+        <a href="#models" class="btn-primary"><span>Explore Models</span></a>
+        <a href="#experience" class="btn-outline">Watch Film</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-num">340+</span><span class="stat-label">Cars Available</span></div>
+    <div class="stat"><span class="stat-num">18</span><span class="stat-label">Brands</span></div>
+    <div class="stat"><span class="stat-num">1,500+</span><span class="stat-label">Happy Clients</span></div>
+    <div class="stat"><span class="stat-num">0-100</span><span class="stat-label">In 2.1 Seconds</span></div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee">
+      <span>FERRARI</span><span class="accent">★</span>
+      <span>LAMBORGHINI</span><span class="accent">★</span>
+      <span>BUGATTI</span><span class="accent">★</span>
+      <span>MCLAREN</span><span class="accent">★</span>
+      <span>PORSCHE</span><span class="accent">★</span>
+      <span>ASTON MARTIN</span><span class="accent">★</span>
+      <span>ROLLS-ROYCE</span><span class="accent">★</span>
+      <span>KOENIGSEGG</span><span class="accent">★</span>
+      <span>FERRARI</span><span class="accent">★</span>
+      <span>LAMBORGHINI</span><span class="accent">★</span>
+      <span>BUGATTI</span><span class="accent">★</span>
+      <span>MCLAREN</span><span class="accent">★</span>
+      <span>PORSCHE</span><span class="accent">★</span>
+      <span>ASTON MARTIN</span><span class="accent">★</span>
+      <span>ROLLS-ROYCE</span><span class="accent">★</span>
+      <span>KOENIGSEGG</span><span class="accent">★</span>
+    </div>
+  </div>
+
+  <!-- CARS GRID -->
+  <section class="section" id="models">
+    <div class="section-header">
+      <span class="section-tag">// Our Fleet</span>
+      <h2 class="section-title">SELECT YOUR <span>BEAST</span></h2>
+    </div>
+    <div class="cars-grid" id="carsGrid"></div>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section class="video-section" id="experience">
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=80" alt="Ferrari" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.35;">
+    <div class="video-overlay">
+      <h2>FEEL THE<br><span style="color:var(--red)">POWER</span></h2>
+      <div class="play-btn" onclick="openVideo()">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+      <p style="margin-top:20px;color:var(--gray);letter-spacing:2px;font-size:0.85rem;">WATCH THE OFFICIAL FILM</p>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal" id="modal">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt=""/>
+        <div class="modal-media-badge" id="modalBadge">FOR SALE</div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-brand" id="modalBrand"></div>
+        <div class="modal-name" id="modalName"></div>
+        <div class="modal-price" id="modalPrice"></div>
+        <div class="modal-specs-grid" id="modalSpecs"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <iframe class="modal-video" id="modalVideo" src="" allowfullscreen></iframe>
+        <div class="modal-actions">
+          <a href="about.html" class="btn-primary"><span>Request Test Drive</span></a>
+          <a href="about.html" class="btn-outline">Get Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIDEO MODAL -->
+  <div class="modal-overlay" id="videoOverlay" onclick="closeVideo(event)">
+    <div style="max-width:900px;width:100%;position:relative;">
+      <button class="modal-close" onclick="closeVideo()" style="top:-20px;right:0;">✕</button>
+      <iframe width="100%" height="500" src="https://www.youtube.com/embed/IEXc3N4ZFJA?autoplay=1"
+        frameborder="0" allowfullscreen allow="autoplay"></iframe>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="logo">VEL<span>O</span>CE</span>
+      <p>The world's premier destination for exotic and luxury sports cars. We don't sell cars — we deliver dreams.</p>
+    </div>
+    <div>
+      <h4>Models</h4>
+      <ul>
+        <li><a href="#">Ferrari</a></li>
+        <li><a href="#">Lamborghini</a></li>
+        <li><a href="#">McLaren</a></li>
+        <li><a href="#">Bugatti</a></li>
+        <li><a href="#">Porsche</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Test Drive</a></li>
+        <li><a href="#">Financing</a></li>
+        <li><a href="#">Insurance</a></li>
+        <li><a href="#">Delivery</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#">+213 555 000 000</a></li>
+        <li><a href="#">info@veloce.dz</a></li>
+        <li><a href="#">Algiers, Algeria</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2025 VELOCE. All rights reserved.</span>
+    <span>Powered by Passion & Speed</span>
+  </div>
+
+  <script>
+    // Custom Cursor
+    const cursor = document.getElementById('cursor');
+    const ring = document.getElementById('cursorRing');
+    document.addEventListener('mousemove', e => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+      setTimeout(() => {
+        ring.style.left = e.clientX + 'px';
+        ring.style.top  = e.clientY + 'px';
+      }, 80);
+    });
+
+    // Car Data
+    const cars = [
+      {
+        brand: 'Ferrari', name: '296 GTB', price: '$320,000',
+        img: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=800&q=80',
+        hp: '830hp', speed: '330km/h', accel: '2.9s', engine: 'V6 Hybrid',
+        desc: 'The Ferrari 296 GTB redefines the concept of fun to drive. A revolutionary hybrid V6 engine delivers explosive power with a soundtrack that sends chills down your spine.',
+        video: 'https://www.youtube.com/embed/abc123'
+      },
+      {
+        brand: 'Lamborghini', name: 'Huracán EVO', price: '$285,000',
+        img: 'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80',
+        hp: '640hp', speed: '325km/h', accel: '2.9s', engine: 'V10 NA',
+        desc: 'The Huracán EVO pushes boundaries with its naturally aspirated V10 and advanced aerodynamics. Every corner is a masterclass in Italian engineering.',
+        video: 'https://www.youtube.com/embed/def456'
+      },
+      {
+        brand: 'McLaren', name: '720S Spider', price: '$385,000',
+        img: 'https://images.unsplash.com/photo-1621135802920-133df287f89c?w=800&q=80',
+        hp: '720hp', speed: '341km/h', accel: '2.8s', engine: 'V8 TT',
+        desc: 'Open-air perfection. The 720S Spider combines the raw performance of the Coupé with the thrill of open-top motoring. Carbon fiber everywhere.',
+        video: 'https://www.youtube.com/embed/ghi789'
+      },
+      {
+        brand: 'Porsche', name: '911 GT3 RS', price: '$235,000',
+        img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80',
+        hp: '525hp', speed: '296km/h', accel: '3.2s', engine: 'Flat-6 NA',
+        desc: 'The ultimate track weapon for the road. The GT3 RS brings motorsport technology directly to public roads with its race-derived suspension and aero package.',
+        video: 'https://www.youtube.com/embed/jkl012'
+      },
+      {
+        brand: 'Bugatti', name: 'Chiron Super Sport', price: '$3,900,000',
+        img: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80',
+        hp: '1,600hp', speed: '440km/h', accel: '2.4s', engine: 'W16 Quad-T',
+        desc: 'The pinnacle of automotive achievement. The Chiron Super Sport is not just a car — it is a statement. 1,600 horsepower of pure French-German hypercar excellence.',
+        video: 'https://www.youtube.com/embed/mno345'
+      },
+      {
+        brand: 'Aston Martin', name: 'DB12 Volante', price: '$290,000',
+        img: 'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80',
+        hp: '671hp', speed: '320km/h', accel: '3.6s', engine: 'V8 TT',
+        desc: 'Aston Martin\'s most powerful open-top GT ever built. The DB12 Volante is the perfect fusion of luxury grand touring and breathtaking performance.',
+        video: 'https://www.youtube.com/embed/pqr678'
+      }
+    ];
+
+    // Render Grid
+    const grid = document.getElementById('carsGrid');
+    cars.forEach((car, i) => {
+      grid.innerHTML += `
+        <div class="car-card" onclick="openModal(${i})">
+          <img src="${car.img}" alt="${car.name}" loading="lazy"/>
+          <div class="car-card-overlay">
+            <div class="car-brand">${car.brand}</div>
+            <div class="car-name">${car.name}</div>
+            <div class="car-price">${car.price}</div>
+            <div class="car-specs">
+              <div class="spec"><strong>${car.hp}</strong>Power</div>
+              <div class="spec"><strong>${car.speed}</strong>Top Speed</div>
+              <div class="spec"><strong>${car.accel}</strong>0-100</div>
+            </div>
+          </div>
+          <a href="#" class="car-cta" onclick="event.stopPropagation();openModal(${i})">View Details →</a>
+        </div>`;
+    });
+
+    // Modal
+    function openModal(i) {
+      const car = cars[i];
+      document.getElementById('modalImg').src   = car.img;
+      document.getElementById('modalBrand').textContent = car.brand;
+      document.getElementById('modalName').textContent  = car.name;
+      document.getElementById('modalPrice').textContent = car.price;
+      document.getElementById('modalDesc').textContent  = car.desc;
+      document.getElementById('modalVideo').src = car.video;
+      document.getElementById('modalSpecs').innerHTML = `
+        <div class="modal-spec-item"><span class="modal-spec-val">${car.hp}</span><span class="modal-spec-key">Horsepower</span></div>
+        <div class="modal-spec-item"><span class="modal-spec-val">${car.speed}</span><span class="modal-spec-key">Top Speed</span></div>
+        <div class="modal-spec-item"><span class="modal-spec-val">${car.accel}</span><span class="modal-spec-key">0-100 km/h</span></div>
+        <div class="modal-spec-item"><span class="modal-spec-val">${car.engine}</span><span class="modal-spec-key">Engine</span></div>`;
+      document.getElementById('modalOverlay').classList.add('active');
+    }
+    function closeModal(e) {
+      if (!e || e.target === document.getElementById('modalOverlay') || e.target.classList.contains('modal-close'))
+        document.getElementById('modalOverlay').classList.remove('active');
+    }
+    function openVideo()  { document.getElementById('videoOverlay').classList.add('active'); }
+    function closeVideo(e) {
+      if (!e || e.target === document.getElementById('videoOverlay') || e.target.classList.contains('modal-close'))
+        document.getElementById('videoOverlay').classList.remove('active');
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.style.opacity = 1;
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.car-card').forEach(el => {
+      el.style.opacity = 0;
+      el.style.transition = 'opacity 0.8s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
